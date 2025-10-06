@@ -1,0 +1,15 @@
+{% extends "home/base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="container py-4">
+  <div class="card shadow-sm">
+    <div class="card-header fw-bold">Bienvenido a la página principal</div>
+    <div class="card-body">
+      <p class="mb-0">Desde aquí puedes ingresar a:</p>
+      <a class="btn btn-primary mt-3 me-2" href="{% url 'videos' %}">Videos</a>
+      <a class="btn btn-secondary mt-3 me-2" href="{% url 'usuarios' %}">Usuarios</a>
+      <a class="btn btn-outline-dark mt-3" href="{% url 'creditos' %}">Créditos</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
